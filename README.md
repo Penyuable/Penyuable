@@ -17,7 +17,7 @@ Building thoughtful digital products through engineering, technology, and design
 
 <br/>
 
-<a href="https://github.com/Bryxy">
+<a href="https://github.com/Penyuable">
 <img src="https://img.shields.io/badge/GITHUB-BRYXY-0B0F14?style=for-the-badge&logo=github&logoColor=38BDF8" />
 </a>
 <a href="https://linkedin.com/in/samuel-bryant-eka-putra">
