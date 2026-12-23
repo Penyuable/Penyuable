@@ -1,13 +1,12 @@
+ <div align="center">
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0B0F14&height=10" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0B0F14&height=12" width="100%" />
+<br/>
 
-<br/><br/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=550&lines=SOFTWARE+ENGINEERING;MOBILE+%26+FRONTEND+DEVELOPMENT;DESIGNING+DIGITAL+EXPERIENCES" alt="Typing SVG" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=500&lines=SOFTWARE+ENGINEERING;MOBILE+%26+FRONTEND+DEVELOPMENT;DESIGNING+DIGITAL+EXPERIENCES" alt="Typing SVG" />
-
-<br/><br/>
+<br/>
 
 # SAMUEL BRYANT EKA PUTRA
 
@@ -17,7 +16,7 @@ Building thoughtful digital products through engineering, technology, and design
 
 <br/>
 
-<a href="https://github.com/Penyuable">
+<a href="https://github.com/Bryxy">
 <img src="https://img.shields.io/badge/GITHUB-BRYXY-0B0F14?style=for-the-badge&logo=github&logoColor=38BDF8" />
 </a>
 <a href="https://linkedin.com/in/samuel-bryant-eka-putra">
@@ -46,7 +45,7 @@ My interests span mobile engineering, frontend development, backend systems, and
 
 I enjoy working across the entire product lifecycle — from defining concepts and designing interfaces to engineering, integrating, and deploying applications.
 
-**My approach is simple:** build software that is intuitive to use, reliable in operation, and thoughtfully engineered.
+**My approach:** Build software that is intuitive to use, reliable in operation, and thoughtfully engineered.
 
 ---
 
@@ -119,33 +118,11 @@ I enjoy working across the entire product lifecycle — from defining concepts a
 
 <div align="center">
 
-**MOBILE DEVELOPMENT**
+<img src="https://skillicons.dev/icons?i=kotlin,android,flutter,dart,react,nextjs,typescript,javascript,html,css,tailwind,nodejs,nestjs,java,postgres,supabase,prisma,figma,git,github,vscode,postman&perline=11&theme=dark" alt="Technology Stack" />
 
-<img src="https://skillicons.dev/icons?i=kotlin,android,flutter,dart&theme=dark" />
+<br/>
 
-<br/><br/>
-
-**FRONTEND DEVELOPMENT**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,html,css,tailwind&theme=dark" />
-
-<br/><br/>
-
-**BACKEND DEVELOPMENT**
-
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,java&theme=dark" />
-
-<br/><br/>
-
-**DATABASE & ORM**
-
-<img src="https://skillicons.dev/icons?i=postgres,supabase,prisma&theme=dark" />
-
-<br/><br/>
-
-**DESIGN & DEVELOPMENT TOOLS**
-
-<img src="https://skillicons.dev/icons?i=figma,git,github,vscode,postman&theme=dark" />
+<sub>MOBILE · FRONTEND · BACKEND · DATABASE · DESIGN · DEVELOPMENT TOOLS</sub>
 
 </div>
 
@@ -175,11 +152,11 @@ The platform brings multiple departments into one integrated environment, helpin
 
 **TECHNOLOGY**
 
-<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,nestjs,supabase,postgres,prisma&theme=dark" />
+Next.js · React · Tailwind CSS · NestJS · Supabase · PostgreSQL · Prisma
 
 <br/>
 
-<a href="https://github.com/kmgitgroup/luxomanagementdashboard">
+<a href="https://github.com/Kemenangan-Masindo-Group/luxomanagementdashboard">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-0B0F14?style=for-the-badge&logo=github&logoColor=38BDF8" />
 </a>
 
@@ -193,7 +170,7 @@ The platform brings multiple departments into one integrated environment, helpin
 
 **01 — UNDERSTAND**
 
-Understand the problem, identify requirements, and define the objectives before implementation.
+Understand the problem, identify requirements, and define objectives before implementation.
 
 </td>
 <td width="50%" valign="top">
@@ -231,7 +208,7 @@ Continuously improve performance, usability, responsiveness, and overall product
 - Database performance and query optimization.
 - Modern frontend engineering patterns.
 - Cross-platform mobile application development.
-- Better software architecture and system integration.
+- Software architecture and system integration.
 
 ---
 
@@ -270,6 +247,6 @@ Building meaningful products through design and engineering.
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0B0F14&height=12" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0B0F14&height=10" width="100%" />
 
 </div>
